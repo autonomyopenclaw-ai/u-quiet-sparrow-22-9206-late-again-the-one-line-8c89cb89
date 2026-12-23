@@ -6,7 +6,7 @@ Writes one funny one-line excuse for being late (<=160 chars) to
 """
 import os
 
-EXCUSE = "My alarm and I are in a committed relationship; the snooze button is just the third wheel."
+EXCUSE = "I snoozed my alarm so many times it started charging me rent — I got evicted at 9:47."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
